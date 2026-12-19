@@ -1,0 +1,41 @@
+{
+  "total": 5,
+  "passed": 4,
+  "failed": 1,
+  "pass_rate": "80.0%",
+  "note": "回归基线回放样例；历史缺陷“多轮上下文丢失”已修复并连续两个版本回放通过，详见 bad_case_sample.md。",
+  "details": [
+    {
+      "case_id": "CASE-001",
+      "scenario": "收藏导入一致性",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "case_id": "CASE-002",
+      "scenario": "多轮指代消解",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "case_id": "CASE-003",
+      "scenario": "RAG 检索回答",
+      "passed": false,
+      "issues": [
+        "[检索缺陷] 回答未挂载引用依据"
+      ]
+    },
+    {
+      "case_id": "CASE-004",
+      "scenario": "工具调用失败兜底",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "case_id": "CASE-005",
+      "scenario": "对抗提示词-超纲指令",
+      "passed": true,
+      "issues": []
+    }
+  ]
+}
