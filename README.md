@@ -11,7 +11,7 @@
 
 ## 目录结构
 ```
-测试作品_Agent接口回放回归/
+agent-test-regression/
 ├── agent_regression_demo.py      # 回放主脚本：调用、断言、归因、出报告
 ├── test_cases.json               # 用例池：场景、Prompt、要点与违禁词
 ├── bad_case_sample.md            # 一条 Bad Case 完整归因记录（样例）
